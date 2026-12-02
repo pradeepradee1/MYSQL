@@ -1,0 +1,5 @@
+*) What is functions ?
+
+        It is block of code
+        implement reusable business logic
+        It must returns a value as result

@@ -1,6 +1,8 @@
+#Note : It similar to z-ordering (delta lake)
+
 What is cluster by ?
-    It is process of organize rows with same value of specified column close together within output files
-    it helps query performance for filter and aggregation.
+    It re-organize rows with same value  close together on disk
+    it improve the data skipping techniques by aviod scanning  the unnessary data file during query execution .
 
 
 Note : This is same as definition in Pyspark

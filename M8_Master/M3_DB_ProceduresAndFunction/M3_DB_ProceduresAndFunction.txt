@@ -1,12 +1,15 @@
 Fuctions	:
-			
-			1) Return a value explicitly
-			2) Can not contain transaction control statements
+			1) A function is used to implement reusable business operations
+			2) It must return a scalar value
+			3) it doesn't support the DML , TCL
+			4) it limited support error handling
 
 
 Procedured 	:
 			
-			1) Does not return a value explicitly.
-			2) Can contain transaction control statements (COMMIT, ROLLBACK)
+			1) A stored procedure is used to execute database operations
+			2) It can return a none or scalar value.
+			3) it support the DML , TCL 
+			4) it support error handling
 
 

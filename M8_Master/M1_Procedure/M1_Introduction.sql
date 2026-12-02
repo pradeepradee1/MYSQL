@@ -1,7 +1,7 @@
 /*
 What Is Procedure ?
 
-		It is block of code and objects will stored in the database
+		It is block of code
 
 		The Block Of Code includes the 
 

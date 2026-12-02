@@ -7,6 +7,8 @@ begin
 	declare v_product_name varchar(100);
 	declare v_price int;
 
+	set @v_price_1:=100;
+
 	select productname,price
 	into v_product_name,v_price
 	from Productv1
